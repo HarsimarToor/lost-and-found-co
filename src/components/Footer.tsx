@@ -2,6 +2,7 @@ import Link from "next/link";
 import { FaFacebook, FaInstagram, FaTiktok, FaFacebookMessenger } from "react-icons/fa6";
 import { photoCredits, unsplashHome, unsplashProfile } from "@/config/photos";
 import { nav, secondaryNav, site } from "@/config/site";
+import { AgencyCredit } from "./Sections";
 
 export default function Footer() {
   return (
@@ -49,7 +50,11 @@ export default function Footer() {
       <div className="border-t-2 border-line">
         <div className="container-page flex flex-col gap-2 py-5 font-mono text-[10px] tracking-widest text-muted uppercase sm:flex-row sm:justify-between">
           <p>© {new Date().getFullYear()} {site.name} · Made in Davao</p>
-          {site.isDemo && <p>Demo by Simmerly · fictional brand</p>}
+          {site.isDemo && (
+            <p className="flex flex-wrap items-center gap-1.5">
+              Demo by <AgencyCredit tone="light" className="h-3" /> · fictional brand
+            </p>
+          )}
         </div>
       </div>
       <div className="border-t border-line">

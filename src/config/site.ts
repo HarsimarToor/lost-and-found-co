@@ -37,6 +37,8 @@ export const site = {
   short: "L&F",
   tagline: "Streetwear for the ones who never fit the mold. Designed and printed in Davao City.",
   isDemo: true,
+  // Agency credit in the demo ribbon and footer. Set url once the Simmerly Web site is live.
+  agency: { name: "Simmerly Web", url: "" },
 
   contact: {
     phone: "0918 765 4321",
