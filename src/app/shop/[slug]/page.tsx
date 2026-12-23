@@ -38,8 +38,8 @@ export default async function ProductPage({ params }: Props) {
           <span className="text-paper">{product.name}</span>
         </nav>
 
-        <div className="mt-6 grid gap-10 lg:grid-cols-[1.1fr_1fr]">
-          <div className="grid gap-3 sm:grid-cols-2">
+        <div className="mt-6 grid grid-cols-1 gap-10 lg:grid-cols-[1.1fr_1fr]">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             <Photo src={product.image} alt={product.name} label="Product photo" className="aspect-[4/5] sm:col-span-2" priority />
             <Photo src={product.image} alt={`${product.name}, close-up`} label="Detail shot" className="aspect-square" grayscale />
             <div className="flex aspect-square flex-col justify-end bg-acid p-5 text-ink">
