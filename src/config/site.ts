@@ -38,7 +38,7 @@ export const site = {
   tagline: "Streetwear for the ones who never fit the mold. Designed and printed in Davao City.",
   isDemo: true,
   // Agency credit in the demo ribbon and footer. Set url once the Simmerly Web site is live.
-  agency: { name: "Simmerly Web", url: "" },
+  agency: { name: "Simmerly Web", url: "https://simmerlyweb.vercel.app" },
 
   contact: {
     phone: "0918 765 4321",
